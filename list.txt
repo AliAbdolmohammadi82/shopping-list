@@ -4,3 +4,4 @@ Shopping List
 - apple
 - orange
 - banana
+- juice
