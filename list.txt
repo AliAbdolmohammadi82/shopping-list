@@ -3,3 +3,4 @@ Shopping List
 - milk
 - apple
 - orange
+- banana
