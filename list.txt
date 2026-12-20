@@ -2,4 +2,4 @@ Shopping List
 - bread
 - milk
 -apple
--orange
+-orange-banana
