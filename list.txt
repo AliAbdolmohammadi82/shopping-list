@@ -5,3 +5,4 @@ Shopping List
 - orange
 - banana
 - juice
+- cheese
