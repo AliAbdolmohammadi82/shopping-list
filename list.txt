@@ -6,3 +6,4 @@ Shopping List
 - banana
 - juice
 - cheese
+- potato chips
